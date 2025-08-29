@@ -1,7 +1,7 @@
 import {
-  c,
+  sql,
   python,
-  java,
+  js,
   cpp,
   javascript,
   html,
@@ -10,16 +10,23 @@ import {
   tailwind,
   nodejs,
   git,
-  edunet,
   weatherpedia,
   termpw,
   payloadmaster,
   threejs,
   mhft,
   sketcher,
-  mathwork,
+  ipmc,
   CompileVortex,
-  eduskill,
+  huawei,
+  php,
+  go, 
+  r,
+  noguchi,
+  waccbip,
+  wordpress,
+  enabit,
+  w3s
 } from "../assets";
 
 export const navLinks = [
@@ -38,10 +45,14 @@ export const navLinks = [
 ];
 
 export const services = [
-  { title: "C", icon: c },
+  { title: "Php", icon: php },
   { title: "C++", icon: cpp },
   { title: "Python", icon: python },
-  { title: "Java", icon: java },
+  { title: "Javascript", icon: js },
+  { title: "SQL", icon: sql },
+  { title: "R", icon: r },
+  { title: "Go", icon: go },
+  { title: "Wordpress", icon: wordpress },
 ];
 
 export const technologies = [
@@ -57,38 +68,86 @@ export const technologies = [
 
 export const experiences = [
   {
-    title: "AI/ML Intern",
-    company_name: "EduSkill Foundation | AWS Academy | AICTE",
-    icon: eduskill,
-    iconBg: "#161329",
-    date: "Sep 2023 - Nov 2023",
+    title: "Software Developer",
+    company_name: "W3S Ltd.",
+    location: 'Shell Filling Station, New Town Road, Accra',
+     icon: w3s,
+     iconBg: "#161329",
+    date: "March 2025- Present",
+   
     points: [
-      "Acquired hands-on knowledge of AWS Cloud Foundation, delving into cloud infrastructure, services, and deployment.",
-      "also gaining a solid foundation in Machine Learning, covering topics like algorithms, data analysis, and model building.",
+      "Developed and Banking Systems in leading financial institutions in Ghana as part of a consultancy team.",
+      "Collaborated with cross-functional teams to deliver secure, scalable and compliant software solutions tailored to banking operations",
+      "Participated in system integration, testing and deployment phases supporting critical banking services.",
+      "Worked with modern technologies to enhance core banking functionalities, optimize performance and ensure regulatory alignment",
+      
+
+
     ],
   },
   {
-    title: "Mathwork Ai Virtual Intern",
-    company_name: "Mathwork | AICTE",
-    icon: mathwork,
-    iconBg: "#161329",
-    date: "May 2023 - Sep 2023",
+    title: "Software Developer",
+    company_name: "Intercom Programming and Manufacturing Company(IPMC).",
+    location: 'Tanbu Ln, East Legon, Accra.',
+     icon: ipmc,
+     iconBg: "#161329",
+    date: "October 2024- February 2025",
+   
     points: [
-      "Completed virtual internship, gaining a strong foundation in MATLAB, including data analysis and processing.",
-      "Acquired practical skills in image and signal processing, including segmentation, batch processing, and spectral analysis.",
-      "Developed expertise in machine learning models for clustering, classification, and regression, and customized deep learning techniques for image classification.",
+      "An Airbnb website with Wordpress.",
+      "A Hospital Management System using React",
+      "Redesigned and managed the company's E-commerce site.",
+
+
     ],
   },
   {
-    title: "Artificial Intelligence Intern",
-    company_name: "Edunet Foundation | IBM SkillsBuild | AICTE",
-    icon: edunet,
+    title: "Software Developer || Cybersecurity Engineer",
+    company_name: "Enable It Ghana Ltd",
+    location: '19 Kofi Annan Street, Airport Residential Area, Accra.',
+     icon: enabit ,
     iconBg: "#161329",
-    date: "June 2023 - July 2023",
+    date: "March 2024- September 2024",
     points: [
-      "Engineered a comprehensive Mental Health Fitness Tracker ML model utilizing Python and scikit-learn.",
-      "Maximized the model's performance by refining model parameters and employing ensemble methods, yielding an outstanding accuracy percentage of 98.50%.",
-      "Leveraged 12 regression algorithms to attain precise outcomes in analyzing and predicting mental fitness levels across 150+ countries.",
+      "Built an E-Commerce Website.",
+      "Developed and implemented a comprehensive security awareness training program for all employees.",
+      "Managed and maintained security-related hardware and software, ensuring all systems were up-to-date and in compliance with industry standards and regulations.",
+    ],
+  },
+  {
+    title: "Transmission Engineer",
+    company_name: "Huawei Technologies Ghana.",
+    location: 'Rangoon Ln, Cantonments, Accra',
+     icon: huawei,
+     iconBg: "#161329",
+    date: "October 2022 - November 2023",
+    points: [
+      "Responsible for organising and managing field engineers to solve fiber issues.",
+      "Monitoring microwave sites, fiber links and troubleshooting solutions.",
+    ],
+  },
+  {
+    title: "IT Intern",
+    company_name: "Noguchi Memorial Institute for Medical Research",
+    location:'S Legon Dr, Accra.',
+     icon: noguchi,
+     iconBg: "#161329",
+    date: "June 2020 - August 2020",
+    points: [
+      "Managed company network, resolved software and hardware issues, managed company’s database.",
+      
+    ],
+  },
+  {
+    title: "Biomed Intern",
+    company_name: "West African Centre For Cell Biology of Infectious Pathogens (WACCBIP)",
+    location: 'University of Ghana, Accra.',
+     icon: waccbip,
+     iconBg: "#161329",
+    date: "July 2019 - August 2019",
+    points: [
+      "Bioinformatics, Homology Modeling, Molecular Dynamics Simulations, Molecular Docking, Nano Modelling.",
+      
     ],
   },
 ];

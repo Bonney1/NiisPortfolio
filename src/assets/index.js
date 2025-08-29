@@ -1,13 +1,20 @@
 // Import company logos
-import mathwork from "./company/mathwork.png";
-import edunet from "./company/edunet.png";
-import eduskill from "./company/eduskill.png";
+import huawei from "./company/huawei.png";
+import ipmc from "./company/ipmc.png";
+import noguchi from "./company/noguchi.png";
+import waccbip from "./company/waccbip.png";
+import enabit from "./company/enabit.png";
+import w3s from "./company/w3s.png"
 
 // Import tech stack images
 import python from "./tech-stack/python.png";
-import c from "./tech-stack/c.png";
+import php from "./tech-stack/php.png";
 import cpp from "./tech-stack/cpp.png";
-import java from "./tech-stack/java.png";
+import js from "./tech-stack/js.png";
+import sql from "./tech-stack/sql.png";
+import go from "./tech-stack/go.png";
+import r from "./tech-stack/r.png";
+import wordpress from "./tech-stack/wordpress.png";
 
 // Import project images
 import weatherpedia from "./projects/WeatherPedia.png";
@@ -34,12 +41,9 @@ import menu from "./menu.svg";
 import close from "./close.svg";
 
 export {
-  mathwork,
-  edunet,
   python,
-  c,
   cpp,
-  java,
+  js,
   github,
   css,
   git,
@@ -58,5 +62,15 @@ export {
   logo,
   menu,
   close,
-  eduskill,
+  sql, 
+  php,
+  go,
+  r,
+  ipmc,
+  waccbip,
+  noguchi,
+  huawei,
+  wordpress,
+  enabit,
+  w3s,
 };
